@@ -1,0 +1,5 @@
+.grid-3 {
+  display: grid;
+  gap: 3px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
