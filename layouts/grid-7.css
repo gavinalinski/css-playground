@@ -1,0 +1,5 @@
+.grid-7 {
+  display: grid;
+  gap: 7px;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
