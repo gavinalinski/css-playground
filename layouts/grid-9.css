@@ -1,0 +1,5 @@
+.grid-9 {
+  display: grid;
+  gap: 9px;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+}
