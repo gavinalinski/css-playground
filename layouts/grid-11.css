@@ -1,0 +1,5 @@
+.grid-11 {
+  display: grid;
+  gap: 11px;
+  grid-template-columns: repeat(11, minmax(0, 1fr));
+}
